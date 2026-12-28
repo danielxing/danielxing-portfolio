@@ -1,5 +1,11 @@
 {
+  "headers": [
+    { "source": "/v2", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive" }] },
+    { "source": "/v2/:path*", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive" }] }
+  ],
   "rewrites": [
+    { "source": "/v2", "destination": "/v2/index.html" },
+    { "source": "/v2/case-study/china-market-entry", "destination": "/v2/case-study/china-market-entry/index.html" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
