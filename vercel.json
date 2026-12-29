@@ -6,6 +6,8 @@
   "rewrites": [
     { "source": "/v2", "destination": "/v2/index.html" },
     { "source": "/v2/case-study/china-market-entry", "destination": "/v2/case-study/china-market-entry/index.html" },
+    { "source": "/v2/zh", "destination": "/v2/zh/index.html" },
+    { "source": "/v2/zh/case-study/china-market-entry", "destination": "/v2/zh/case-study/china-market-entry/index.html" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
