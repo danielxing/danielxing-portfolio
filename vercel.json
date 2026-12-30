@@ -1,14 +1,74 @@
 {
   "headers": [
-    { "source": "/v2/assets/:path*", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
-    { "source": "/v2", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive" }] },
-    { "source": "/v2/:path*", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive" }] }
+    {
+      "source": "/assets/:path*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/v2",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/v2/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/v2/zh",
+      "destination": "/zh",
+      "permanent": true
+    },
+    {
+      "source": "/v2/zh/index.html",
+      "destination": "/zh",
+      "permanent": true
+    },
+    {
+      "source": "/v2/case-study/china-market-entry",
+      "destination": "/case-study/china-market-entry",
+      "permanent": true
+    },
+    {
+      "source": "/v2/case-study/china-market-entry/index.html",
+      "destination": "/case-study/china-market-entry",
+      "permanent": true
+    },
+    {
+      "source": "/v2/zh/case-study/china-market-entry",
+      "destination": "/zh/case-study/china-market-entry",
+      "permanent": true
+    },
+    {
+      "source": "/v2/zh/case-study/china-market-entry/index.html",
+      "destination": "/zh/case-study/china-market-entry",
+      "permanent": true
+    },
+    {
+      "source": "/v2/case-study/china-market-entry.html",
+      "destination": "/case-study/china-market-entry",
+      "permanent": true
+    }
   ],
   "rewrites": [
-    { "source": "/v2", "destination": "/v2/index.html" },
-    { "source": "/v2/case-study/china-market-entry", "destination": "/v2/case-study/china-market-entry/index.html" },
-    { "source": "/v2/zh", "destination": "/v2/zh/index.html" },
-    { "source": "/v2/zh/case-study/china-market-entry", "destination": "/v2/zh/case-study/china-market-entry/index.html" },
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/zh",
+      "destination": "/zh/index.html"
+    },
+    {
+      "source": "/case-study/china-market-entry",
+      "destination": "/case-study/china-market-entry/index.html"
+    },
+    {
+      "source": "/zh/case-study/china-market-entry",
+      "destination": "/zh/case-study/china-market-entry/index.html"
+    }
   ]
 }
