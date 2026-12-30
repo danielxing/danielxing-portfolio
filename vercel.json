@@ -70,5 +70,6 @@
       "source": "/zh/case-study/china-market-entry",
       "destination": "/zh/case-study/china-market-entry/index.html"
     }
-  ]
+  ],
+  "trailingSlash": false
 }
